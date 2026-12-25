@@ -9,5 +9,5 @@
 | E-mail | Password |
 |---|---|
 | ali@example.com | CourtAli#2026 |
-| hazim@example.com | CourtSiti#2026 |
-| anieq@example.com | CourtKumar#2026 |
+| siti@example.com | CourtSiti#2026 |
+| kumar@example.com | CourtKumar#2026 |
